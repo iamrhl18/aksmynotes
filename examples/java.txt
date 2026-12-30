@@ -1,0 +1,3 @@
+Rahul Kumar built CareerConnect, a platform for searching job openings.
+CareerConnect imports jobs from Greenhouse and Lever.
+The backend uses Spring Boot and stores job listings in PostgreSQL.
