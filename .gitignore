@@ -1,0 +1,12 @@
+target/
+*.class
+*.log
+*.iml
+.idea/
+.vscode/
+.env*
+application-local.*
+*.pem
+*.key
+.DS_Store
+notes/
