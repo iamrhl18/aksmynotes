@@ -55,7 +55,7 @@ In Postman, choose **Body → form-data** and set the field type to **File** for
 
 ## Tests and limitations
 
-Run `mvn verify` to compile the app and test upload validation, splitting, search parameters, source attribution and the no-match path. The tests do not require a Groq key. The sample commands above exercise the live model separately.
+Run `mvn verify` to compile the app and test upload validation, splitting, search parameters, source attribution and the no-match path. The tests do not require a Groq key. Set `RUN_MODEL_TEST=true` to also start the HTTP server, download MiniLM and test retrieval with a local stand-in for Groq. GitHub Actions runs this test. The sample commands above exercise the live provider separately.
 
 This is a single-user demo bound to localhost. All requests use the same index. It resets on restart, and repeated uploads append passages. Do not expose it publicly without authentication and separate user indexes. Use sample data instead of confidential notes. The direct chat endpoint sends the input to Groq without searching.
 

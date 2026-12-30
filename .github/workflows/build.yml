@@ -16,3 +16,5 @@ jobs:
           java-version: '21'
           cache: maven
       - run: mvn --batch-mode --no-transfer-progress verify
+        env:
+          RUN_MODEL_TEST: "true"
